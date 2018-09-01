@@ -1,4 +1,5 @@
-# Chipper - A CHIP-8 Emulator written in C using SDL2
+# Chipper
+**A CHIP-8 Emulator written in C using SDL2**
 
 Hello fellow programmers and emulation enthusiasts alike! Welcome to the beginning of this hopefully fantastic and in depth guide to programming your very own CHIP-8 emulator!
 
