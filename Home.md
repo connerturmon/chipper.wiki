@@ -1,4 +1,4 @@
-# CHIP-8 Comprehensive Programming Guide
+## CHIP-8 Comprehensive Programming Guide
 * [Intro](https://github.com/connerturmon/chipper/wiki/Intro)
     * [Emulation Explained](https://github.com/connerturmon/chipper/wiki/Emulation-Explained)
     * [Overview](https://github.com/connerturmon/chipper/wiki/Overview)
