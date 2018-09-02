@@ -8,7 +8,7 @@ The first thing we are going to do is set up a **struct** that includes all of t
 typedef struct CHIP8
 {
     /* CHIP-8 Registers */
-    Uint8  V[GENERAL_REGS]; /* General Purpose Registers */
+    Uint8  V[0xF]; /* General Purpose Registers */
     Uint8  ST;              /* Sound Timer */
     Uint8  DT;              /* Delay Timer */
     Uint8  SP;              /* Stack Pointer */
