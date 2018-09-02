@@ -1,0 +1,52 @@
+# Creating our CHIP-8 CPU
+
+This guide will be focusing more on the *implementation* of the CHIP-8 system as software code, rather than *documenting* the CHIP-8. For this reason, you should really reference the CHIP-8 resources offered in [the previous section](https://github.com/connerturmon/chipper/wiki/Emulation-Explained) in order to gain a solid understanding of all of its components.
+
+The first thing we are going to do is set up a **struct** that includes all of the CPU components of our CHIP-8:
+
+```C
+typedef struct CHIP8
+{
+    /* CHIP-8 Registers */
+    Uint8  V[GENERAL_REGS]; /* General Purpose Registers */
+    Uint8  ST;              /* Sound Timer */
+    Uint8  DT;              /* Delay Timer */
+    Uint8  SP;              /* Stack Pointer */
+    Uint16 PC;              /* Program Counter */
+    Uint16 I;               /* Holds Addresses */
+
+    /* Current opcode */
+    Uint16 opcode;
+
+    /* CHIP8 Memory */
+    Uint16 stack[16];
+    Uint8  memory[MEMORY_SIZE];
+    Uint32 graphics[GRAPHICS_W * GRAPHICS_H];
+    Uint8  key[0x10];
+} CHIP8;
+```
+
+If you are new to C, the `typedef struct` just allows us to declare variables of type `CHIP8` without having to prefix it with `struct`. The `CHIP8` at the very end of the struct following the semi-colon is necessary if we are using this `typedef` trick.
+
+Let's go over this structure definition step by step so that you can understand each component.
+
+## CPU Registers
+
+```C
+/* CHIP-8 Registers */
+    Uint8  V[0xF];          /* General Purpose Registers */
+    Uint8  ST;              /* Sound Timer */
+    Uint8  DT;              /* Delay Timer */
+    Uint8  SP;              /* Stack Pointer */
+    Uint16 PC;              /* Program Counter */
+    Uint16 I;               /* Holds Addresses */
+```
+
+These are our CHIP-8 CPU registers. This includes the 16 general purpose 8-bit registers *V0-VF* implemented through our 8-bit, or 1 Byte, (`Uint8`) array titled `V`. It has a size of `0xF` because that is the hexadecimal representation of 16.
+
+The CHIP8 structure also includes all of the other registers:
+* `ST` : *Sound Timer* - Counts down at a rate of 60Hz (we'll get into timings later) and at 0, beeps.
+* `DT` : *Delay Timer* - Counts down at a rate of 60Hz and at 0, stops delay.
+* `SP` : *Stack Pointer* - Points to the top of the stack.
+* `PC` : *Program Counter* - Points to current operation to be executed.
+* `I`  : Register used to hold an address.
