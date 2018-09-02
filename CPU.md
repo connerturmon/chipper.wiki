@@ -66,4 +66,4 @@ These are the necessary memory arrays we will need for subroutines, RAM, and gra
 
 Now that we've got our main CPU structure set up, we can move on to preparing our graphics.
 
-**Next Section:** Preparing Graphics
+**Next Section:** [Preparing Graphics](https://github.com/connerturmon/chipper/wiki/Preparing-Graphics)
