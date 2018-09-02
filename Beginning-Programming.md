@@ -42,7 +42,7 @@ Let's go over this structure definition step by step so that you can understand 
     Uint16 I;               /* Holds Addresses */
 ```
 
-These are our CHIP-8 CPU registers. This includes the 16 general purpose 8-bit registers *V0-VF* implemented through our 8-bit, or 1 Byte, (`Uint8`) array titled `V`. It has a size of `0xF` because that is the hexadecimal representation of 16.
+These are our CHIP-8 CPU registers. This includes the 16 general purpose 8-bit registers *V0-VF* implemented through our 8-bit, or 1 Byte (`Uint8`), array titled `V`. It has a size of `0xF` because that is the hexadecimal representation of 16.
 
 The CHIP8 structure also includes all of the other registers:
 * `ST` : *Sound Timer* - Counts down at a rate of 60Hz (we'll get into timings later) and at 0, beeps.
