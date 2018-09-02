@@ -8,6 +8,13 @@ An **emulation**, on the other hand, is when you recreate the hardware of the sy
 
 ## How Do You Emulate?
 
-In order to emulate a system you must understand the technical aspects of it, so that you can write code that reflects that way it operated. In this guide I will cover how to do this for the CHIP-8 so that you can create your own, and hopefully any other kind of emulator.
+In order to emulate a system you must understand the technical aspects of it, so that you can write code that reflects the way it operates. This includes writing software to emulate these components:
+* Central Processing Unit (CPU) / Registers
+* Timing
+* Graphics Processing Unit (GPU)
+* Audio Processing Unit (APU)
+* Memory Management Unit (MMU)
+* and more depending on the system.
+In this guide I will cover how to do this for the CHIP-8 so that you can create your own, and hopefully any other kind of emulator.
 
 **Next Section:**
