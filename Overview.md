@@ -29,4 +29,4 @@ So how do we turn this into actual code? This is where the tricky and time consu
 
 Using these resources you should be able to gather enough information about the CHIP-8 system to understand it inside and out, which is when you are finally ready to start implementing the components through software.
 
-**Next Section:**
+**Next Section:** [Beginning Programming](https://github.com/connerturmon/chipper/wiki/Beginning-Programming)
