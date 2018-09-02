@@ -14,7 +14,7 @@ First we need to determine the steps of emulation:
 
 1. Load ROM file into a form our program can use.
 2. Set up all our programs components *(CPU, GPU, SDL, etc.)*
-3. Start the *fetch, decode, execute* cycle.
+3. Start the _**fetch, decode, execute**_ cycle.
 4. Update any timers.
 5. Draw graphics to the screen.
 6. Rinse & Repeat from step 3.
