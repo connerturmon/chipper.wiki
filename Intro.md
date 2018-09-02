@@ -12,3 +12,5 @@ Without further ado, let us begin! Here is an overview of the various sections o
 ### What is emulation, and how does it work?
 
 Describes the difference between simulation and emulation, and how emulation is even possible.
+
+**Next Section:** [Emulation Explained](https://github.com/connerturmon/chipper/wiki/Emulation-Explained)
