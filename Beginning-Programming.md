@@ -41,6 +41,7 @@ Let's go over this structure definition step by step so that you can understand 
     Uint16 PC;              /* Program Counter */
     Uint16 I;               /* Holds Addresses */
 ```
+<sup>Note: Those of you new to C may be unfamiliar with `Uint8`, `Uint16`, etc. These types simply mean Unsigned Integer of 8 bits, 16 bits, etc. These types are typedefs of the uint8_t, uint16_t, etc. types found in the <stdint.h> header.</sup>
 
 These are our CHIP-8 CPU registers. This includes the 16 general purpose 8-bit registers *V0-VF* implemented through our 8-bit, or 1 Byte (`Uint8`), array titled `V`. It has a size of `0xF` because that is the hexadecimal representation of 16.
 
