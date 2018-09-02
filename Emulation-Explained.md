@@ -2,7 +2,7 @@
 
 What exactly is emulation and how is it different than a simulation?
 
-A **simulation** is for all intents and purposes a recreation or interpretation of something that exists. For example, you could create a Pacman clone by writing your own functions that mimic the gameplay of Pacman, and even go as far as to use its assets, but this would simply be a simulation since it does not use the original games Read Only Memory (or ROM).
+A **simulation** is for all intents and purposes a recreation or interpretation of something that exists. For example, you could create a Pacman clone by writing your own functions that mimic the gameplay of Pacman, and even go as far as to use its assets, but this would simply be a simulation since it does not use the original game's Read Only Memory (or ROM).
 
 An **emulation**, on the other hand, is when you recreate the hardware of the system through software so that it can interpret the data from a ROM file and execute the original game.
 
