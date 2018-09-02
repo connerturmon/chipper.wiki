@@ -15,6 +15,7 @@ In order to emulate a system you must understand the technical aspects of it, so
 * Audio Processing Unit (APU)
 * Memory Management Unit (MMU)
 * and more depending on the system.
+
 In this guide I will cover how to do this for the CHIP-8 so that you can create your own, and hopefully any other kind of emulator.
 
 **Next Section:**
