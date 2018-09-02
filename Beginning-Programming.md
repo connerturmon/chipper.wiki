@@ -4,4 +4,4 @@ This guide will be focusing more on the *implementation* of the CHIP-8 system as
 
 Without further ado, let's begin programming!
 
-**Next Section:**
+**Next Section:** [CPU](https://github.com/connerturmon/chipper/wiki/CPU)
