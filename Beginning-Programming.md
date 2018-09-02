@@ -24,6 +24,7 @@ typedef struct CHIP8
     Uint32 graphics[64 * 32];
 } CHIP8;
 ```
+<sup>Note: It is highly recommended to make constants/macros for the array sizes (memory, stack, etc.). I did not do that here for the sake of readability.</sup>
 
 If you are new to C, the `typedef struct` just allows us to declare variables of type `CHIP8` without having to prefix it with `struct`. The `CHIP8` at the very end of the struct following the semi-colon is necessary if we are using this `typedef` trick.
 
