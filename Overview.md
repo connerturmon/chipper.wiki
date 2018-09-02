@@ -19,3 +19,12 @@ First we need to determine the steps of emulation:
 * Draw graphics to the screen.
 * Rinse. Repeat.
 
+So how do we turn this into actual code? This is where the tricky and time consuming part comes in, and it's not even the programming part.
+
+## CHIP-8 References
+
+* [Cowgod's CHIP-8 Reference](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM) - In-depth CHIP-8 documentation including instructions.
+* [CHIP-8 Documentation GitHub](https://github.com/mattmikolay/chip-8/wiki/CHIP%E2%80%908-Technical-Reference) - Essentially an updated Cowgod CHIP-8 Reference with better readability.
+* [Chipper Source Code](https://github.com/connerturmon/chipper) - And of course, the source code for this wiki/emulator.
+
+Using these resources you should be able to gather enough information about the CHIP-8 system to understand it inside and out, which is when you are finally ready to start implementing the components through software.
