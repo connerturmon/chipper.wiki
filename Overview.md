@@ -12,12 +12,12 @@ So you've selected your language and you're ready to go. All of the examples in 
 
 First we need to determine the steps of emulation:
 
-* Load ROM file into a form our program can use.
-* Set up all our programs components *(CPU, GPU, SDL, etc.)*
-* Start the fetch, decode, execute cycle.
-* Update any timers.
-* Draw graphics to the screen.
-* Rinse. Repeat.
+1. Load ROM file into a form our program can use.
+2. Set up all our programs components *(CPU, GPU, SDL, etc.)*
+3. Start the fetch, decode, execute cycle.
+4. Update any timers.
+5. Draw graphics to the screen.
+6. Rinse & Repeat from step 3.
 
 So how do we turn this into actual code? This is where the tricky and time consuming part comes in, and it's not even the programming part.
 
