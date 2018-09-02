@@ -49,3 +49,21 @@ The CHIP8 structure also includes all of the other registers:
 * `SP` : *Stack Pointer* - Points to the top of the stack.
 * `PC` : *Program Counter* - Points to current operation to be executed.
 * `I`  : Register used to hold an address.
+
+```C
+    /* Current opcode */
+    Uint16 opcode;
+```
+Because our opcode is 2 Bytes long, we need a 16 bit Unsigned Integer type to hold it. This is the variable in which our opcode we fetch later will be stored.
+
+```C
+    /* CHIP8 Memory */
+    Uint16 stack[16];
+    Uint8  memory[4096];
+    Uint32 graphics[64 * 32];
+```
+These are the necessary memory arrays we will need for subroutines, RAM, and graphics respectively. Our `stack` can hold 16 addresses for subroutines (addresses are 16 bits long), our `memory` has 4096 Bytes, and our `graphics` holds all of the pixels for our drawing (screen width * screen height).
+
+Now that we've got our main CPU structure set up, we can move on to preparing our graphics.
+
+**Next Section:** Preparing Graphics
