@@ -20,8 +20,8 @@ typedef struct CHIP8
 
     /* CHIP8 Memory */
     Uint16 stack[16];
-    Uint8  memory[MEMORY_SIZE];
-    Uint32 graphics[GRAPHICS_W * GRAPHICS_H];
+    Uint8  memory[4096];
+    Uint32 graphics[64 * 32];
 } CHIP8;
 ```
 
