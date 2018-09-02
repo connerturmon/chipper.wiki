@@ -18,4 +18,4 @@ In order to emulate a system you must understand the technical aspects of it, so
 
 In this guide I will cover how to do this for the CHIP-8 so that you can create your own, and hopefully any other kind of emulator.
 
-**Next Section:**
+**Next Section:** [Overview](https://github.com/connerturmon/chipper/wiki/Overview)
