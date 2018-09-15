@@ -1,4 +1,4 @@
-##### Learn to Program a CHIP-8 Emulator
+#### Learn Emulation Programming
 
 * [Intro](https://github.com/connerturmon/chipper/wiki/Intro)
     * [Emulation Explained](https://github.com/connerturmon/chipper/wiki/Emulation-Explained)
