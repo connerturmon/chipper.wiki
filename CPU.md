@@ -28,7 +28,7 @@ If you are new to C, the `typedef struct` just allows us to declare variables of
 
 Let's go over this structure definition step by step so that you can understand each component.
 
-## CPU Registers
+### CPU Registers
 
 ```C
 /* CHIP-8 Registers */
@@ -50,6 +50,7 @@ The CHIP8 structure also includes all of the other registers:
 * `PC` : *Program Counter* - Points to current operation to be executed.
 * `I`  : Register used to hold an address.
 
+### Memory
 ```C
     /* Current opcode */
     Uint16 opcode;
@@ -62,7 +63,7 @@ Because our opcode is 2 Bytes long, we need a 16 bit Unsigned Integer type to ho
     Uint8  memory[4096];
     Uint32 graphics[64 * 32];
 ```
-These are the necessary memory arrays we will need for subroutines, RAM, and graphics respectively. Our `stack` can hold 16 addresses for subroutines (addresses are 16 bits long), our `memory` has 4096 Bytes, and our `graphics` holds all of the pixels for our drawing (screen width * screen height).
+These are the necessary memory arrays we will need for subroutines, RAM, and graphics respectively. Our `stack` can hold 16 addresses for subroutines (addresses are 16 bits long), our `memory` has 4096 Bytes (4KB RAM), and our `graphics` holds all of the pixels for our drawing (*screen width* * *screen height*).
 
 Now that we've got our main CPU structure set up, we can move on to preparing our graphics.
 
